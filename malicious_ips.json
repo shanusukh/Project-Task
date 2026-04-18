@@ -1,0 +1,18 @@
+{
+    "generated_at": "2026-04-13T21:05:19.923697+00:00",
+    "total_malicious_ips": 3,
+    "firewall_block_list": [
+        {
+            "ip": "10.10.10.88",
+            "event_count": 5400
+        },
+        {
+            "ip": "203.0.113.5",
+            "event_count": 4200
+        },
+        {
+            "ip": "198.51.100.9",
+            "event_count": 170
+        }
+    ]
+}

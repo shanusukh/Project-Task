@@ -1,0 +1,121 @@
+{
+    "scan_time": "2026-04-13T21:06:25.468057+00:00",
+    "total_files_scanned": 19,
+    "threats_found": 1,
+    "results": [
+        {
+            "file": "./credentials.json",
+            "sha256": "96f71ff4b47b3a568e95e506e59d16d174edee8c8e3bb495527f75786dfd02bb",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./scan_report.json",
+            "sha256": "df1e37aaa3bf08b749fa31ed69a822553458a1c3c8bfcab40b8a0fcde7205477",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./sample_traffic.csv",
+            "sha256": "e9b57f3874f4838e6d4051f9d09c6e8e6d6eb3a6683674a430b5ba45ff8c1498",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./suspect_photo.jpg",
+            "sha256": "014cbbdea18e174f73f360f198707d0e8a6b089dc7d749c736468a12fa1cd7f9",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./task2_siem_lite.py",
+            "sha256": "04adcf30b5b0ccd5fbda2e44efd47f20eed06af49f466100a7c751bc03ec2171",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./sample_auth.log",
+            "sha256": "8918757aa8b7d677e7de2c78e59ecbad8f7386a68e41b409391cda72d15bd036",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./malicious_ips.json",
+            "sha256": "90a40ee32d0c3f40ec556c2fedd3b519d91b26d18453fbb34d7d4a41a2bee1db",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./clean_file.txt",
+            "sha256": "fa57731cc349a6e4a72fccbc398f2235a133501db5b0d7f2016edbe754e95571",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./task3_malware_analyzer.py",
+            "sha256": "0de94b2c0119215390ef2d128a6e16bb456c8456152a647500a6119849b5d409",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./task1_secure_auth.py",
+            "sha256": "20c172bd9753835a7396112046b8e517f74695ad81ae348ff8aa14e088bfea7f",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./.vscode/settings.json",
+            "sha256": "bbc0bc5c1cd4598aebe369debb9d79af7204318a379a1f80d62eff09bc11c422",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./QUARANTINE_VAULT/20260413_210617_malware_empty.bin",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "status": "THREAT",
+            "threat_name": "TestSignature.EmptyFile"
+        },
+        {
+            "file": "./__pycache__/task3_malware_analyzer.cpython-312.pyc",
+            "sha256": "715dfa0eb9a59ed14824a06d7fe2cbc76c3b65c71d81ee7d4472d12fe32368c6",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./__pycache__/task1_secure_auth.cpython-312.pyc",
+            "sha256": "a20148d16597d79561985aaab2fad510d08c0c1f3b87c979a3d1ceb2d85d4884",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./__pycache__/task2_siem_lite.cpython-312.pyc",
+            "sha256": "5eac0d973fdf782de435bd6536bea0540c03f66379408edffb31cb304b16fe8d",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./.venv/pyvenv.cfg",
+            "sha256": "95f0a56963a1036d42dd80b546ce378a9e524f6c64a1ec41215a2ed0a6065789",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./.venv/bin/python3",
+            "sha256": "1319c137ea5d30f1d7599943cb0e72666648c20a94cf5932dd095364d07dafeb",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./.venv/bin/python3.12",
+            "sha256": "1319c137ea5d30f1d7599943cb0e72666648c20a94cf5932dd095364d07dafeb",
+            "status": "CLEAN",
+            "threat_name": null
+        },
+        {
+            "file": "./.venv/bin/python",
+            "sha256": "1319c137ea5d30f1d7599943cb0e72666648c20a94cf5932dd095364d07dafeb",
+            "status": "CLEAN",
+            "threat_name": null
+        }
+    ]
+}
